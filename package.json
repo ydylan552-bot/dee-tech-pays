@@ -1,0 +1,16 @@
+{
+    "name": "dee-tech-pays",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=20.6"
+    },
+    "scripts": {
+        "start": "node server.js",
+        "local": "node --env-file=.env server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.6",
+        "express": "^4.21.2"
+    }
+}

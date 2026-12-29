@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEE TECH PAYS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+
+    <header>
+      <div class="logo">💚</div>
+      <h1>DEE TECH PAYS</h1>
+      <p class="subtitle">M-Pesa Payment Portal</p>
+    </header>
+
+    <!-- stats -->
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-val" id="statTotal">—</span>
+        <span class="stat-lbl">Payments</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val green" id="statPaid">—</span>
+        <span class="stat-lbl">Paid</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val amber" id="statPending">—</span>
+        <span class="stat-lbl">Pending</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val" id="statAmount">—</span>
+        <span class="stat-lbl">KES collected</span>
+      </div>
+    </div>
+
+    <!-- form -->
+    <form id="payForm">
+
+      <div class="field">
+        <label for="phone">Customer Phone Number</label>
+        <input id="phone" type="tel" placeholder="e.g. 0712345678" required autocomplete="off" />
+        <span class="hint">The customer will get an STK push on this number</span>
+      </div>
+
+      <div class="field">
+        <label for="amount">Amount (KES)</label>
+        <input id="amount" type="number" min="1" step="1" placeholder="e.g. 500" required />
+      </div>
+
+      <div class="field">
+        <label for="reference">Reference <span class="opt">(optional)</span></label>
+        <input id="reference" type="text" maxlength="12" placeholder="e.g. INV-001" />
+      </div>
+
+      <div class="recipient">
+        <span class="label">Payment goes to</span>
+        <span class="phone">📱 0795053497</span>
+      </div>
+
+      <button type="submit" id="payBtn">
+        <span id="btnText">Send STK Push</span>
+        <span id="btnSpinner" class="spinner hidden"></span>
+      </button>
+
+      <div id="formMsg" class="msg hidden"></div>
+    </form>
+
+    <!-- status tracker -->
+    <div id="tracker" class="tracker hidden">
+      <div class="tracker-status">
+        <span id="statusIcon">⏳</span>
+        <span id="statusText">Waiting for PIN…</span>
+      </div>
+      <div id="receiptBox" class="receipt hidden"></div>
+      <div id="noteBox"    class="note    hidden"></div>
+      <button id="newPayBtn" class="secondary hidden">New Payment</button>
+    </div>
+
+    <!-- history -->
+    <section id="history">
+      <div class="hist-header">
+        <h2>Recent Payments</h2>
+        <button id="refreshBtn" class="icon-btn" title="Refresh">&#x21BB;</button>
+      </div>
+      <div id="histList" class="hist-list">
+        <p class="empty">Loading…</p>
+      </div>
+    </section>
+
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

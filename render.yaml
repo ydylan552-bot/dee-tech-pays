@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: dee-tech-pays
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MPESA_BASE
+        sync: false
+      - key: CONSUMER_KEY
+        sync: false
+      - key: CONSUMER_SECRET
+        sync: false
+      - key: SHORTCODE
+        sync: false
+      - key: PASSKEY
+        sync: false
+      - key: TRANSACTION_TYPE
+        sync: false
+      - key: PARTY_B
+        sync: false
+      - key: PUBLIC_URL
+        sync: false
+      - key: CALLBACK_TOKEN
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false

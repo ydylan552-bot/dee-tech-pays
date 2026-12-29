@@ -1,0 +1,8 @@
+node_modules
+.env
+payments.json
+ngrok.log
+server.log
+push.ps1
+test.ps1
+*.txt
